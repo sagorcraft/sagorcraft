@@ -51,8 +51,8 @@ A clean workspace to plan tasks, organize categories and track progress. Built a
 
 ## 📫 Contact
 
-- Email: [sagorroy4778@gmail.com](mailto:your-email@gmail.com)
-- LinkedIn: [https://www.linkedin.com/in/sagorcraft/](https://www.linkedin.com/in/sagorcraft/)
+- Email: [your-email@gmail.com](mailto:your-email@gmail.com)
+- LinkedIn: your-linkedin-username
 - GitHub: [github.com/sagorcraft](https://github.com/sagorcraft)
 
 ---
@@ -65,9 +65,10 @@ Passionate about creating fast, responsive and user-friendly web applications, a
 
 ## 🌐 Socials:
 
-<a href="[https://facebook.com/sagoroym](https://www.facebook.com/sagoroym)"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white" /></a>
-<a href="[https://linkedin.com/in/sagorcraft](https://www.linkedin.com/in/sagorcraft/)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+<a href="https://facebook.com/your-username"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white" /></a>
+<a href="https://linkedin.com/in/your-username"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
 <a href="https://instagram.com/your-username"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" /></a>
+<a href="https://tiktok.com/@your-username"><img src="https://img.shields.io/badge/TikTok-000000?style=flat&logo=tiktok&logoColor=white" /></a>
 
 ---
 
@@ -119,10 +120,10 @@ Passionate about creating fast, responsive and user-friendly web applications, a
 
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 My Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sagorcraft&theme=radical&no-frame=true&row=1&column=7" />
+  <img src="trophies.png" alt="My Achievements" width="100%" />
 </p>
 
 ---
@@ -131,14 +132,6 @@ Passionate about creating fast, responsive and user-friendly web applications, a
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-</p>
-
----
-
-## 🔝 Top Contributed Repo
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sagorcraft&repo=YOUR_REPO_NAME&theme=radical" />
 </p>
 
 ---
