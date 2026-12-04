@@ -51,8 +51,8 @@ A clean workspace to plan tasks, organize categories and track progress. Built a
 
 ## 📫 Contact
 
-- Email: [your-email@gmail.com](mailto:your-email@gmail.com)
-- LinkedIn: your-linkedin-username
+- Email: [sagorroy4778@gmail.com](mailto:your-email@gmail.com)
+- LinkedIn: [sagorcraft](https://www.linkedin.com/in/sagorcraft/)
 - GitHub: [github.com/sagorcraft](https://github.com/sagorcraft)
 
 ---
@@ -65,10 +65,9 @@ Passionate about creating fast, responsive and user-friendly web applications, a
 
 ## 🌐 Socials:
 
-<a href="https://facebook.com/your-username"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white" /></a>
-<a href="https://linkedin.com/in/your-username"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+<a href="[https://facebook.com/sagoroym](https://www.facebook.com/sagoroym)"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white" /></a>
+<a href="[https://linkedin.com/in/sagorcraft](https://www.linkedin.com/in/sagorcraft/)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
 <a href="https://instagram.com/your-username"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" /></a>
-<a href="https://tiktok.com/@your-username"><img src="https://img.shields.io/badge/TikTok-000000?style=flat&logo=tiktok&logoColor=white" /></a>
 
 ---
 
