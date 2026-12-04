@@ -51,8 +51,8 @@ A clean workspace to plan tasks, organize categories and track progress. Built a
 
 ## 📫 Contact
 
-- Email: [your-email@gmail.com](mailto:your-email@gmail.com)
-- LinkedIn: your-linkedin-username
+- Email: [sagorroy4778@gmail.com](mailto:your-email@gmail.com)
+- LinkedIn: [https://www.linkedin.com/in/sagorcraft/](https://www.linkedin.com/in/sagorcraft/)
 - GitHub: [github.com/sagorcraft](https://github.com/sagorcraft)
 
 ---
